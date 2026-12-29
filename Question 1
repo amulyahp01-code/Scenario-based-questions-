@@ -1,0 +1,32 @@
+//Write a C program that takes orderAmount (float) and isVIP (int: 1 for true, 0 for false) and calculates the final delivery charge.//
+
+#include <stdio.h>
+
+int main()
+{
+    float orderAmount, deliveryCharge;
+    int isVIP;
+
+    printf("Enter order amount: ");
+    scanf("%f", &orderAmount);
+
+    printf("Are you a VIP member (1 for Yes, 0 for No): ");
+    scanf("%d", &isVIP);
+
+    if (isVIP == 1)
+    {
+        deliveryCharge = 0;
+    }
+    else if (orderAmount >= 50)
+    {
+        deliveryCharge = 0;
+    }
+    else
+    {
+        deliveryCharge = 5;
+    }
+
+    printf("Final delivery charge = $%.2f\n", deliveryCharge);
+
+    return 0;
+}
