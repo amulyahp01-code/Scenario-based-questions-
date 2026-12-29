@@ -1,0 +1,29 @@
+//A house hold track expenses in rupees across 3 weeks (rows) and 3 categories -Groceries, Transport and Bill. Calculate the grand total spent over 3 weeks//
+
+#include <stdio.h>
+
+int main()
+{
+    float expenses[3][3], total = 0;
+    int i, j;
+
+    char *categories[3] = {
+        "Groceries", "Transport", "Bills"
+    };
+
+    for(i = 0; i < 3; i++)
+    {
+        printf("\nWeek %d:\n", i + 1);
+
+        for(j = 0; j < 3; j++)
+        {
+            printf("%s: ", categories[j]);
+            scanf("%f", &expenses[i][j]);
+            total = total + expenses[i][j];
+        }
+    }
+
+    printf("\nGrand Total Spent = Rs. %.2f\n", total);
+
+    return 0;
+}
